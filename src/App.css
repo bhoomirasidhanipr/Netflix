@@ -1,0 +1,416 @@
+.root,
+#root {
+  min-height: 100%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #141414;
+  color: white;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+/* LOGIN */
+
+.login-page {
+  min-height: 100vh;
+  position: relative;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.62)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.login-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.82));
+}
+
+.login-content {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+.login-header {
+  padding: 28px 48px;
+}
+
+.brand {
+  color: #e50914;
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.login-form {
+  width: min(420px, 90%);
+  margin: 80px auto 0;
+  background: rgba(0, 0, 0, 0.78);
+  padding: 60px 68px 40px;
+  border-radius: 6px;
+}
+
+.login-form h1 {
+  font-size: 2rem;
+  margin-bottom: 28px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: none;
+  border-radius: 4px;
+  background: #333;
+  color: white;
+  outline: none;
+}
+
+.login-form input::placeholder {
+  color: #8c8c8c;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 8px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: #f6121d;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #b3b3b3;
+  font-size: 0.9rem;
+  margin-top: 12px;
+}
+
+.login-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.help-link {
+  background: none;
+  border: none;
+  color: #b3b3b3;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.help-link:hover {
+  text-decoration: underline;
+}
+
+/* HOME */
+
+.navbar {
+  background: linear-gradient(to bottom, #000, #111);
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: #e50914;
+  font-size: 40px;
+  font-weight: 800;
+  margin-right: 30px;
+}
+
+.navbar a {
+  color: #e5e5e5;
+  text-decoration: none;
+  margin-right: 18px;
+  transition: color 0.2s ease;
+}
+
+.navbar a:hover {
+  color: #e50914;
+}
+
+.nav-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.plan-pill {
+  background: #1f1f1f;
+  color: #f3f3f3;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.user {
+  color: #f3f3f3;
+}
+
+.logout-btn {
+  background: transparent;
+  border: 1px solid #444;
+  color: #f3f3f3;
+  border-radius: 999px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.banner {
+  min-height: 560px;
+  background:
+    linear-gradient(to right, rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.15)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.banner-content {
+  margin-left: 60px;
+  max-width: 560px;
+}
+
+.banner h1 {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+  font-size: 16px;
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.play {
+  background: #fff;
+  color: #111;
+}
+
+.info {
+  background: rgba(109, 109, 110, 0.7);
+  color: white;
+}
+
+.subscribe-btn {
+  background: #e50914;
+  color: white;
+}
+
+.section {
+  padding: 30px;
+}
+
+.section h2 {
+  margin-bottom: 16px;
+}
+
+.movies {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.movies img {
+  width: 220px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  flex: 0 0 auto;
+}
+
+.movies img:hover {
+  transform: scale(1.06);
+}
+
+.movies::-webkit-scrollbar {
+  display: none;
+}
+
+/* SUBSCRIPTION */
+
+.subscription-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.78)),
+    url("https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.subscription-container {
+  width: 100%;
+  max-width: 980px;
+  background: rgba(10, 10, 10, 0.9);
+  border-radius: 12px;
+  padding: 40px;
+}
+
+.subscription-container h2,
+.subscription-container h3 {
+  color: white;
+}
+
+.plan-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.plan-card {
+  background: #1f1f1f;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 18px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.plan-card.active {
+  border-color: #e50914;
+  background: #2d0b0b;
+}
+
+.plan-price {
+  color: #e50914;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.plan-card ul {
+  padding-left: 18px;
+}
+
+.payment-form {
+  background: #0d0d0d;
+  padding: 24px;
+  border-radius: 10px;
+}
+
+.payment-form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 6px;
+}
+
+.payment-row {
+  display: flex;
+  gap: 12px;
+}
+
+.success-message,
+.error-message {
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.success-message {
+  background: rgba(0, 128, 0, 0.12);
+  color: #5ee56d;
+}
+
+.error-message {
+  background: rgba(229, 9, 20, 0.12);
+  color: #ff7a7a;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 14px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.pay-btn:hover {
+  background: #f6121d;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .nav-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .banner-content {
+    margin: 0 24px;
+  }
+
+  .plan-cards,
+  .payment-row {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .login-form {
+    padding: 48px 24px;
+  }
+
+  .subscription-container {
+    padding: 24px;
+  }
+}
